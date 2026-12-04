@@ -36,7 +36,11 @@ import { experiences } from '@/data/experiences';
                   {exp.period}
                 </span>
               </div>
-              <p class="text-sm leading-relaxed mb-4" style="color: var(--color-text-muted);">{exp.description}</p>
+              <ul class="list-disc list-inside text-sm leading-relaxed mb-4 flex flex-col gap-1" style="color: var(--color-text-muted);">
+                {exp.description.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
               <div class="flex flex-wrap gap-2">
                 {exp.tags.map((tag) => (
                   <span class="text-xs font-mono bg-accent-600/20 text-accent-600 dark:text-accent-300 px-2 py-0.5 rounded">
